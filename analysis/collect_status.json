@@ -1,17 +1,6 @@
 {
  "runs": [
   {
-   "kind": "series",
-   "started": "2026-11-12 11:33",
-   "finished": "2026-11-12 11:34",
-   "pages": 12,
-   "items": 577,
-   "errors": [],
-   "files": [
-    "data/raw/series/note_観測ログ_raw_2026-11-12_1133.csv"
-   ]
-  },
-  {
    "kind": "shelf",
    "started": "2026-11-13 01:15",
    "finished": "2026-11-13 01:16",
@@ -717,6 +706,19 @@
    "files": [
     "data/raw/series/note_観測ログ_raw_2026-11-30_1158.csv",
     "data/raw/sources/note_生成元_raw_2026-11-30_1158.csv"
+   ]
+  },
+  {
+   "kind": "shelf",
+   "started": "2026-12-01 05:30",
+   "finished": "2026-12-01 05:31",
+   "pages": 10,
+   "items": 403,
+   "errors": [
+    "investment_money: initialData が見つからない（ページの形が変わったか、記事一覧が無い）"
+   ],
+   "files": [
+    "note_棚_raw_2026-12-01_0530.csv"
    ]
   }
  ]
