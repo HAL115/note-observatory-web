@@ -1,17 +1,6 @@
 {
  "runs": [
   {
-   "kind": "shelf",
-   "started": "2026-11-14 00:42",
-   "finished": "2026-11-14 00:42",
-   "pages": 10,
-   "items": 468,
-   "errors": [],
-   "files": [
-    "note_棚_raw_2026-11-14_0042.csv"
-   ]
-  },
-  {
    "kind": "series",
    "started": "2026-11-14 02:23",
    "finished": "2026-11-14 02:24",
@@ -723,6 +712,19 @@
    "files": [
     "data/raw/series/note_観測ログ_raw_2026-12-02_1618.csv",
     "data/raw/sources/note_生成元_raw_2026-12-02_1618.csv"
+   ]
+  },
+  {
+   "kind": "scan",
+   "started": "2026-12-03 07:46",
+   "finished": "2026-12-03 07:48",
+   "pages": 15,
+   "items": 1359,
+   "errors": [
+    "M&A: HTTP 404 https://note.com/hashtag/M%26A"
+   ],
+   "files": [
+    "note_タグ探し_raw_2026-12-03_0746.csv"
    ]
   }
  ]
