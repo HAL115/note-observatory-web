@@ -1,17 +1,6 @@
 {
  "runs": [
   {
-   "kind": "series",
-   "started": "2026-11-15 10:20",
-   "finished": "2026-11-15 10:20",
-   "pages": 12,
-   "items": 580,
-   "errors": [],
-   "files": [
-    "data/raw/series/note_観測ログ_raw_2026-11-15_1020.csv"
-   ]
-  },
-  {
    "kind": "scan",
    "started": "2026-11-15 16:53",
    "finished": "2026-11-15 16:55",
@@ -729,6 +718,18 @@
    ],
    "files": [
     "note_棚_raw_2026-12-05_0124.csv"
+   ]
+  },
+  {
+   "kind": "series",
+   "started": "2026-12-05 12:08",
+   "finished": "2026-12-05 12:09",
+   "pages": 12,
+   "items": 563,
+   "errors": [],
+   "files": [
+    "data/raw/series/note_観測ログ_raw_2026-12-05_1208.csv",
+    "data/raw/sources/note_生成元_raw_2026-12-05_1208.csv"
    ]
   }
  ]
