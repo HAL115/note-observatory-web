@@ -2,18 +2,6 @@
  "runs": [
   {
    "kind": "series",
-   "started": "2026-11-19 03:26",
-   "finished": "2026-11-19 03:26",
-   "pages": 12,
-   "items": 580,
-   "errors": [],
-   "files": [
-    "data/raw/series/note_観測ログ_raw_2026-11-19_0326.csv",
-    "data/raw/sources/note_生成元_raw_2026-11-19_0326.csv"
-   ]
-  },
-  {
-   "kind": "series",
    "started": "2026-11-19 11:50",
    "finished": "2026-11-19 11:51",
    "pages": 12,
@@ -738,6 +726,19 @@
    "files": [
     "data/raw/series/note_観測ログ_raw_2026-12-09_1512.csv",
     "data/raw/sources/note_生成元_raw_2026-12-09_1512.csv"
+   ]
+  },
+  {
+   "kind": "scan",
+   "started": "2026-12-09 21:50",
+   "finished": "2026-12-09 21:52",
+   "pages": 15,
+   "items": 1335,
+   "errors": [
+    "M&A: HTTP 404 https://note.com/hashtag/M%26A"
+   ],
+   "files": [
+    "note_タグ探し_raw_2026-12-09_2150.csv"
    ]
   }
  ]
